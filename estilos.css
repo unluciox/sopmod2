@@ -36,6 +36,9 @@ body{
   align-items: center;
 
 }
+.elmeromero{
+  max-width: 100%px;
+}
 .miniinfo1{
   display: flex;
   justify-content: space-evenly;
