@@ -84,6 +84,7 @@ body{
   gap: 20px;
   flex-wrap: wrap;
   align-items: center;
+  max-width: 100%;
 }
 .nav2 a{
   color: white;
@@ -103,6 +104,10 @@ body{
   background-color: white;
   color: var(--color-primario);
   transition: all 0.5s;
+}
+.border1{
+
+  width: 100%;
 }
 .texto1s{
   padding: 30px;
