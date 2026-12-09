@@ -669,12 +669,12 @@ footer{
 
 .grid-formulario {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-areas: 1fr 1fr;
   gap: 22px 24px;
 }
 
 .fila-completa {
-  grid-column: 1 / -1;
+  grid-column-gap: 20px;
 }
 
 .campo-grupo {
