@@ -68,9 +68,6 @@
 .slide-indicator:hover:after {
   background-color: red;
 }
-.slide-indicator.active:after{
-  
-}
 /* flechas */
 .arrow {
   color: gold;

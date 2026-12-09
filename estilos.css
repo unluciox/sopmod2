@@ -265,7 +265,7 @@ body{
   transition: all 0.5s;
 }
 
-.sec4,.sec7{
+.sec4{
   text-align: center;
   display: flex;
   align-items: center;
@@ -480,9 +480,6 @@ body{
   font-family: var(--fuente-titulos);
 }
 
-.sec4{
-
-}
 .sec4 h3{
   display: flex;
   flex-direction: row;
@@ -614,12 +611,6 @@ body{
   padding: 3px;
 }
 
-
-footer{
-  height: 200px;
-  background-color: darkblue;
-  width: 100%;
-}
 .flecha i{
   color: rgb(61, 197, 255);
   font-size: 70px;
@@ -654,14 +645,6 @@ footer{
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
-.modal-cerrar {
-  position: absolute;
-  top: 12px;
-  right: 18px;
-  font-size: 28px;
-  font-weight: bold;
-  color: #333;
-}
 
 .modal-cerrar:hover {
   color: var(--color-primario);
@@ -673,9 +656,6 @@ footer{
   gap: 22px 24px;
 }
 
-.fila-completa {
-  grid-column-gap: 20px;
-}
 
 .campo-grupo {
   display: flex;
@@ -691,7 +671,7 @@ footer{
 }
 
 .asterisco {
-  color: #e63946;
+  color: red;
 }
 
 .campo-grupo input,
@@ -705,14 +685,9 @@ footer{
   outline: none;
 }
 
-.campo-grupo input:focus,
-.campo-grupo textarea:focus {
-  border-color: var(--color-primario);
-}
-
 .btn-enviar {
   background-color: var(--color-primario);
-  color: #ffffff;
+  color: white;
   border: none;
   border-radius: 30px;
   padding: 12px 32px;
