@@ -24,20 +24,8 @@
     gap: 14px;
     font-size: 24px;
     color: #fff;
-    cursor: pointer;
   }
 
-  .lanave {
-    gap: 20px;
-    width: 100%;
-    background-color: rgb(7, 188, 233);
-  }
-
-  .navtele1 {
-    display: block;
-    font-size: 40px;
-    cursor: pointer;
-  }
   .nav2 {
     flex-direction: column;
     position: absolute;
@@ -54,7 +42,7 @@
   .sec1,
 .rslides,
 .rslides li {
-  height: 600px; /* Ajusta este alto según lo que necesite tu sección */
+  height: 600px;
 }
 
 .rslides li {
