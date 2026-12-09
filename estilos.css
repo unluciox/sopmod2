@@ -37,7 +37,6 @@ body{
 
 }
 .elmeromero{
-  max-width: 1200px;
 }
 .miniinfo1{
   display: flex;
@@ -509,7 +508,7 @@ body{
   align-content: center;
 }
 .galeria img{
-  max-width: 370px;
+  max-width: 363px;
   box-shadow: 5px 10px var(--color-primario);
         transition: all 0.5s;
 }
@@ -518,7 +517,6 @@ body{
   transform: rotate(7deg);
         transition: all 0.5s;
 }
-
 
 .sec5{
   text-align: left;
