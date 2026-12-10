@@ -21,14 +21,13 @@
   -webkit-overflow-scrolling: touch;
   scroll-behavior: smooth;
   width: 100%;
-  scrollbar-width: none;
-  
 }
 .slide {
-  padding: 40px;
+  padding: 10px;
   scroll-snap-align: center;
   position: relative;
-  flex: 0 0 calc(50% - 10px);
+  min-width: 49%;
+  height: 300px;
   text-align: center;
   background-color: rgb(3, 13, 67);
   box-shadow: 2px 20px gold;

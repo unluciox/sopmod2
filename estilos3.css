@@ -228,7 +228,6 @@
   }
 
   #slide-container .slide {
-    flex: 0 0 100%;
     min-width: 100%;
     padding: 20px;
   }

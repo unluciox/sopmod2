@@ -72,7 +72,7 @@
           <img src="slide1.jpg" alt="">
         </picture>
         <div class="texto1s">
-          <h3><div class="barcode"></div> Cleaning <div class="barcode"></div></h3>
+          <h3><div class="barsa"></div> Cleaning <div class="barsa"></div></h3>
           <h2><span class="dog11">Introducing</span> The Best Level Of Cleaning <span class="dog21">Services</span></h2>
           <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. </p>
           <p>Eos sapiente ad quis similique.</p>
@@ -83,7 +83,7 @@
       </li>
       <li><img src="slide2.jpg" alt="">
                 <div class="texto1s">
-          <h3><div class="barcode"></div> Sanitizing <div class="barcode"></div></h3>
+          <h3><div class="barsa"></div> Sanitizing <div class="barsa"></div></h3>
           <h2><span class="dog11">Providing</span> You The Right Sanitizing <span class="dog21">Solutions!</span></h2>
           <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. </p>
           <p>Eos sapiente ad quis similique.</p>
@@ -94,7 +94,7 @@
       </li>
       <li><img src="slide3.jpg" alt="">
               <div class="texto1s">
-          <h3><div class="barcode"></div> Polishing <div class="barcode"></div></h3>
+          <h3><div class="barsa"></div> Polishing <div class="barsa"></div></h3>
           <h2><span class="dog11">Delivering</span> Our Accurate Work Just In <span class="dog21">Time!</span></h2>
           <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. </p>
           <p>Eos sapiente ad quis similique.</p>
@@ -108,7 +108,7 @@
     <section id="service" class="sec2 margen ancho">
 
       <div class="unos">
-        <h3><div class="barcode"></div> Our Services <div class="barcode"></div></h3>
+        <h3><div class="barsa"></div> Our Services <div class="barsa"></div></h3>
         <h2>Services You Will Get By Joining Us.</h2>
         <br><br>
         <a class="dog31" href="">See All Services</a>
@@ -206,7 +206,7 @@
       </div>
       <div class="otherpart wow animate__animated animate__fadeInRight animate__delay-0.5s">
 
-        <h3><div class="barcode"></div> About Us <div class="barcode"></div></h3>
+        <h3><div class="barsa"></div> About Us <div class="barsa"></div></h3>
         <h2>Trusted By Worldwide Clientes Since 1980</h2>
 
         <br><br>
@@ -217,7 +217,7 @@
       </div>
     </section>
     <section class="sec4 margen ancho" id="port">
-        <h3><div class="barcode"></div> PortFolio <div class="barcode"></div></h3>
+        <h3><div class="barsa"></div> PortFolio <div class="barsa"></div></h3>
         <h2>Awesome Portfolio</h2>
       <br><br>
       <div class="galeria">
@@ -246,7 +246,7 @@
 <footer class="sec6" id="test">
 
   <div class="nuhuh wow animate__animated animate__fadeInLeft animate__delay-0.5s">
-        <h3><div class="barcode"></div> Testimonials <div class="barcode"></div></h3>
+        <h3><div class="barsa"></div> Testimonials <div class="barsa"></div></h3>
         <h2>Clients Feedback About Their Experience With Us</h2>
                  <br><br>
         <a class="dog31" href="">Learn More</a>
@@ -301,27 +301,27 @@
 
 <div id="dog" class="modal-fondo">
   <div id="modal" class="modal-caja">
-    <span id="cerrarmodal"></span>
+    <span id="cerrarmodal"><a href="#">--Volver--</a></span>
     <form id="formContacto" class="grid-formulario" novalidate>
 
       <div class="campo-grupo">
         <label for="nombre">Nombre <span class="asterisco">*</span></label>
-        <input type="text" id="nombre" name="nombre">
+        <input type="text" id="nombre" name="nombre" placeholder="nuhuh">
       </div>
 
       <div class="campo-grupo">
         <label for="apellido">Apellido <span class="asterisco">*</span></label>
-        <input type="text" id="apellido" name="apellido">
+        <input type="text" id="apellido" name="apellido" placeholder="(7-7)">
       </div>
 
       <div class="campo-grupo fila-completa">
         <label for="correo">Correo <span class="asterisco">*</span></label>
-        <input type="text" id="correo" name="correo">
+        <input type="text" id="correo" name="correo" placeholder="a">
       </div>
 
       <div class="campo-grupo fila-completa">
         <label for="motivo">Motivo <span class="asterisco">*</span></label>
-        <textarea id="motivo" name="motivo" rows="5"></textarea>
+        <textarea id="motivo" name="motivo" rows="5" placeholder="cat"></textarea>
       </div>
 
       <div class="fila-completa">
@@ -494,21 +494,21 @@ $(function () {
       const motivo = $("#motivo").val().trim();
 
       if (nombre === "" || apellido === "" || correo === "" || motivo === "") {
-        alert("Ningún campo puede estar vacío.");
+        alert("Ya veo dijo el ciego: Ningún campo puede estar vacío.");
         return;
       }
 
       if (/\d/.test(nombre) || /\d/.test(apellido)) {
-        alert("El nombre y el apellido no deben llevar números.");
+        alert("ummm: El nombre y el apellido no deben llevar números.");
         return;
       }
 
       if (!correo.includes("@")) {
-        alert("El correo debe llevar '@'.");
+        alert("brhu: El correo debe llevar '@'.");
         return;
       }
 
-      alert("Formulario enviado correctamente.");
+      alert("Formulario enviado correctamente. o quizas no =-=");
       this.reset();
     });
   });
